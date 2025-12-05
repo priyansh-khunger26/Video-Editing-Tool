@@ -1,0 +1,52 @@
+# ---------------------------------------------------------
+# GLOBAL IGNORE: Node + React + OS crap
+# ---------------------------------------------------------
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Build outputs (Backend + Frontend)
+dist/
+build/
+server/dist/
+video-editor-ui/dist/
+video-editor-ui/build/
+
+# Cache directories
+.cache/
+.vite/
+video-editor-ui/.vite/
+
+# Editor & OS garbage
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary / uploads
+tmp/
+temp/
+server/uploads/
+video-editor-ui/logs/
+server/logs/
